@@ -1,0 +1,21 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"android": "2.2081",
+		"win": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "seshka6400.ru-translator",
+	"name": "RU Translator",
+	"developer": "seshka6400",
+	"description": "Русский перевод для Geometry Dash",
+	"resources": {
+		"fonts": {
+			"rusFont": {
+				"path": "rusFont.ttf",
+				"size": 60,
+				"charset": "32-126,1024-1279"
+			}
+		}
+	}
+}
