@@ -5,14 +5,14 @@
 		"win": "2.2081"
 	},
 	"version": "v1.0.0",
-	"id": "seshka6400.ru-translator",
+	"id": "chai_studios.ru-translator",
 	"name": "RU Translator",
-	"developer": "seshka6400",
+	"developer": "Chai Studios",
 	"description": "Русский перевод для Geometry Dash",
 	"resources": {
 		"fonts": {
-			"rusFont": {
-				"path": "rusFont.ttf",
+			"Roboto-Regular": {
+				"path": "Roboto-Regular.ttf z",
 				"size": 60,
 				"charset": "32-126,1024-1279"
 			}
